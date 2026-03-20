@@ -1,16 +1,52 @@
-# React + Vite
+# 📝 Todo App using Context API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Todo application built with **React (Vite)** using the **Context API** for global state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
+- Add new todos
+- Delete todos
+- Mark todos as completed
+- Centralized state using Context API
+- Clean and component-based structure
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- React (Vite)
+- JavaScript (ES6+)
+- HTML5 & CSS3
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+src/
+├── components/
+│ ├── TodoForm.jsx
+│ ├── TodoItem.jsx
+│
+├── context/
+│ ├── TodoContext.js
+│
+├── App.jsx
+├── main.jsx
+
+
+---
+
+## 📚 What I Learned
+- Managing global state using Context API
+- Structuring React applications
+- Handling events and state updates
+- Writing reusable components
+
+---
+
+## ⚙️ Installation & Setup
+```bash
+git clone https://github.com/Sarthak050205/todo-context-api.git
+cd todo-context-api
+npm install
+npm run dev
