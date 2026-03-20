@@ -1,15 +1,21 @@
 # 📝 Todo App using Context API
 
-A responsive Todo application built with **React (Vite)** using the **Context API** for global state management.
+A responsive and interactive Todo application built with **React (Vite)** using the **Context API** for global state management.
+
+---
+
+## 🔗 Live Demo
+https://todo-context-api-deploy.vercel.app/
 
 ---
 
 ## 🚀 Features
-- Add new todos
-- Delete todos
+- Add, edit, and delete todos
 - Mark todos as completed
-- Centralized state using Context API
-- Clean and component-based structure
+- Filter todos (All / Completed / Pending)
+- Persistent storage using localStorage
+- Global state management with Context API
+- Clean and responsive UI
 
 ---
 
@@ -36,11 +42,20 @@ src/
 
 ---
 
+## 🧠 Key Concepts Used
+- React Context API for global state
+- Component-based architecture
+- Controlled components
+- Local storage integration
+- State and event handling
+
+---
+
 ## 📚 What I Learned
-- Managing global state using Context API
-- Structuring React applications
-- Handling events and state updates
-- Writing reusable components
+- Managing shared state using Context API
+- Structuring scalable React applications
+- Improving code readability and reusability
+- Building real-world interactive UI
 
 ---
 
